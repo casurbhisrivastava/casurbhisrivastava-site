@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:25:17+00:00",
+  "generated_at": "2026-12-02T01:16:10+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,28 +11,44 @@
   ],
   "items": [
     {
-      "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
-      "date": "2026-11-30",
+      "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+      "date": "2026-12-01",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1608DDE87A9CB0184B8581559D4340ADAD80.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16150C06D0024A6E4218884B865EB7127820.PDF"
     },
     {
-      "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
-      "date": "2026-11-30",
+      "title": "RBI – Digital Payments Index for March 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+      "date": "2026-12-01",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR160329F4DE7F0D7C4F8AB05C9FF94C8A3014.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16123210C94A5FCC467C9030F6BD5DDC35F8.PDF"
     },
     {
-      "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
-      "date": "2026-11-30",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1602497D3E3EC5514DE59F5F6930BD2E1448.PDF"
+      "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
+      "link": "https://www.gst.gov.in/newsandupdates/read/694",
+      "date": "2026-12-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Application for Cancellation of Registration, 2026",
+      "link": "https://www.gst.gov.in/newsandupdates/read/693",
+      "date": "2026-12-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Gross and Net GST revenue collections for the month of November, 2026",
+      "link": "https://www.gst.gov.in/newsandupdates/read/692",
+      "date": "2026-12-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
     },
     {
       "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
@@ -233,22 +249,6 @@
       "date": "2026-10-27",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
-    },
-    {
-      "title": "Introduction of e-Invoicing Facility for Recipient Generated Self Invoices under Reverse Charge Mechanism for Domestic Supplies from Unregistered Persons (RCMDOM) and Import of Services (RCMIMP)",
-      "link": "https://www.gst.gov.in/newsandupdates/read/678",
-      "date": "2026-10-16",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Annual Returns in the form of GSTR-9/9C for FY 2025-26",
-      "link": "https://www.gst.gov.in/newsandupdates/read/677",
-      "date": "2026-10-13",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
     }
   ]
 }
