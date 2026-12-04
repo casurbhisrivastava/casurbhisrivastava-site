@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:17:42+00:00",
+  "generated_at": "2026-12-04T14:22:10+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,36 +11,84 @@
   ],
   "items": [
     {
-      "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
-      "date": "2026-12-02",
+      "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
+      "date": "2026-12-04",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16291B629430A4EE4ACBBD533B8F69ECCE51.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1654EDA0070DCFEB41F2912889E2891E2ED5.PDF"
     },
     {
-      "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-      "date": "2026-12-02",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nagar Sahakari Bank Ltd., Maharajganj, U.P.",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64130",
+      "date": "2026-12-04",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1627F02E1D0F02E34FF596CE5432A2341C97.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16528D062321FF95422C9E44C07CBAB81406.PDF"
     },
     {
-      "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
-      "date": "2026-12-02",
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+      "date": "2026-12-04",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1626AF1F6451B88A433BA611FA8F63E57A86.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR164830AA8A90A83D4C9CB34A42FB4BB51C88.PDF"
     },
     {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik – Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64101",
-      "date": "2026-12-02",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+      "date": "2026-12-04",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1623B704CAFE8B6C4648B83F53B41651A506.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1645WSSE7AB0AD8954D4B8485D4E16404E04389.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF"
+    },
+    {
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF"
+    },
+    {
+      "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
+      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
+      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
+      "date": "2026-12-04",
+      "source": "Income Tax Dept - News & e-Campaigns",
+      "category": "income-tax"
+    },
+    {
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "date": "2026-12-03",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF"
+    },
+    {
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "date": "2026-12-03",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF"
     },
     {
       "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
@@ -91,68 +139,12 @@
       "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317NT618B4E4FC2484F6EAC2C55C8885BA5C8.PDF"
     },
     {
-      "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
-      "date": "2026-11-30",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF"
-    },
-    {
       "title": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, wit",
       "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
       "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-155-2026.pdf",
       "date": "2026-11-30",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
-    },
-    {
-      "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3160034F4085AC24678A877596FB6913F30.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT31549F0D9FEE2FD4B3F82B48E08FEE4C6FD.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3145E619244785C4FBD902150185BB9994F.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3131A6E10F0F2D948FA91ED1E6CB60D6772.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3124A40B3EDFBCF4DAA920AC3E218C451BB.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
-      "date": "2026-11-27",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT311F735490DD0924A92AEB17144557F391A.PDF"
     },
     {
       "title": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year",
@@ -245,6 +237,14 @@
     {
       "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
       "link": "https://www.gst.gov.in/newsandupdates/read/683",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
+      "link": "https://www.gst.gov.in/newsandupdates/read/682",
       "date": "2026-11-01",
       "source": "GST Portal (Official)",
       "category": "gst",
