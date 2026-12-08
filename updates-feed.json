@@ -1,17 +1,47 @@
 {
-  "generated_at": "2026-12-07T18:32:32+00:00",
+  "generated_at": "2026-12-08T17:42:46+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
     "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1"
   ],
   "errors": [
-    "https://www.rbi.org.in/pressreleases_rss.xml: HTTP Error 418: Unknown Code",
-    "https://www.rbi.org.in/notifications_rss.xml: HTTP Error 418: Unknown Code",
     "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1: malformed XML/RSS response (not well-formed (invalid token): line 15, column 70)",
     "mca.gov.in: scraper ran but found 0 items -- see mca_debug.html artifact"
   ],
   "items": [
+    {
+      "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+      "date": "2026-12-08",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1672C7DA824318404FC2AF93D5491E7125C0.PDF"
+    },
+    {
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149",
+      "date": "2026-12-08",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16718732ACC95ADF498DAE9DC4E1169700A5.PDF"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143",
+      "date": "2026-12-07",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1662EFF76A182BFC4B85865D204E1ADF0CC8.PDF"
+    },
+    {
+      "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
+      "date": "2026-12-07",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1664D8362D528F10482582DA18B6BE48C866.PDF"
+    },
     {
       "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, u",
       "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf",
@@ -37,12 +67,52 @@
       "category": "income-tax"
     },
     {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF"
+    },
+    {
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "date": "2026-12-04",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF"
+    },
+    {
       "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
       "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
       "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-156-2026.pdf",
       "date": "2026-12-04",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
+    },
+    {
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "date": "2026-12-03",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF"
+    },
+    {
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "date": "2026-12-03",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF"
     },
     {
       "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
@@ -67,6 +137,22 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "date": "2026-11-30",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+      "date": "2026-11-30",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF"
     },
     {
       "title": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, wit",
@@ -160,94 +246,6 @@
       "title": "TDS Registration Advisory for Dealers in Scrap and Other Notified Goods",
       "link": "https://www.gst.gov.in/newsandupdates/read/684",
       "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
-      "link": "https://www.gst.gov.in/newsandupdates/read/683",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
-      "link": "https://www.gst.gov.in/newsandupdates/read/682",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on Important Changes in FORM GST REG-01 for GST Registration",
-      "link": "https://www.gst.gov.in/newsandupdates/read/681",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Gross and Net GST revenue collections for the month of October, 2026",
-      "link": "https://www.gst.gov.in/newsandupdates/read/680",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "CBDT has proposed the Income-tax (Seventh Amendment) Rules, 2026, introducing Rule 281A and new Form 173A for furnishing information to claim exemption on interest income and capital gains from Government securities under Schedule IV of the Income-tax Act, 2025.",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-no-137-2026.pdf",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-no-137-2026.pdf",
-      "date": "2026-10-27",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "Introduction of e-Invoicing Facility for Recipient Generated Self Invoices under Reverse Charge Mechanism for Domestic Supplies from Unregistered Persons (RCMDOM) and Import of Services (RCMIMP)",
-      "link": "https://www.gst.gov.in/newsandupdates/read/678",
-      "date": "2026-10-16",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Annual Returns in the form of GSTR-9/9C for FY 2025-26",
-      "link": "https://www.gst.gov.in/newsandupdates/read/677",
-      "date": "2026-10-13",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "FAQs in relation to recommendations of the 57th GST Council Meeting",
-      "link": "https://www.gst.gov.in/newsandupdates/read/676",
-      "date": "2026-10-13",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "CBDT Notification No. 133/2026 amends the 1988 notification to specify that Joint Commissioners (Appeals) and Additional Commissioners (Appeals) shall be subordinate to the jurisdictional Principal Chief Commissioner or Chief Commissioner of Income-tax. Click here Pagination 1-10 of 69 items Next it",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-133-2026.pdf",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-133-2026.pdf",
-      "date": "2026-10-12",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "Recommendations of the 57th GST Council Meeting – Key Reforms",
-      "link": "https://www.gst.gov.in/newsandupdates/read/675",
-      "date": "2026-10-09",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on “Multistate Registration” Facility for GST Registration",
-      "link": "https://www.gst.gov.in/newsandupdates/read/674",
-      "date": "2026-10-01",
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
