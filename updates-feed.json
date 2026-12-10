@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:00:12+00:00",
+  "generated_at": "2026-12-10T21:59:19+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,36 +11,52 @@
   ],
   "items": [
     {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The U.P Civil Secretariat Primary Co-operative Bank Ltd., Vidhan Bhawan, Lucknow, U.P – Extension of period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160",
-      "date": "2026-12-09",
+      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+      "date": "2026-12-10",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1682EED758927ECE4F33B49D7674AFEE0BC2.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1693E58AC2B06D5E4CAEB7148F7D0F480731.PDF"
     },
     {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Amanath Co-operative Bank Ltd., Bangalore - Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159",
-      "date": "2026-12-09",
+      "title": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
+      "date": "2026-12-10",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR168193408C9C66284F098310E4EB562FCDA4.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1691BBFF8C98CEA646B4B2B1567DD48B34EA.PDF"
     },
     {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Kanaka Pattana Sahakara Bank Niyamita, Davangere - Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158",
-      "date": "2026-12-09",
-      "source": "RBI Press Release",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "date": "2026-12-10",
+      "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16802BB3D233BC4842038405DE9F759037DA.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF"
     },
     {
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad – Extension of Period",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153",
-      "date": "2026-12-09",
-      "source": "RBI Press Release",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "date": "2026-12-10",
+      "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1675EEA06862BE184871A291A69462FF2B73.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "date": "2026-12-10",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF"
+    },
+    {
+      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+      "date": "2026-12-10",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF"
     },
     {
       "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, u",
@@ -99,22 +115,6 @@
       "category": "income-tax"
     },
     {
-      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
-      "date": "2026-12-03",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF"
-    },
-    {
-      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
-      "date": "2026-12-03",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF"
-    },
-    {
       "title": "Advisory on amendment of Principal Place of Business for Taxpayers registered under Rule 14A, 2026",
       "link": "https://www.gst.gov.in/newsandupdates/read/694",
       "date": "2026-12-01",
@@ -137,22 +137,6 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
-    },
-    {
-      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-      "date": "2026-11-30",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
-      "date": "2026-11-30",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF"
     },
     {
       "title": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, wit",
@@ -245,6 +229,22 @@
     {
       "title": "TDS Registration Advisory for Dealers in Scrap and Other Notified Goods",
       "link": "https://www.gst.gov.in/newsandupdates/read/684",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
+      "link": "https://www.gst.gov.in/newsandupdates/read/683",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
+      "link": "https://www.gst.gov.in/newsandupdates/read/682",
       "date": "2026-11-01",
       "source": "GST Portal (Official)",
       "category": "gst",
