@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:59:19+00:00",
+  "generated_at": "2026-12-11T22:54:28+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,52 +11,36 @@
   ],
   "items": [
     {
-      "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
-      "date": "2026-12-10",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1693E58AC2B06D5E4CAEB7148F7D0F480731.PDF"
-    },
-    {
-      "title": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
-      "date": "2026-12-10",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1691BBFF8C98CEA646B4B2B1567DD48B34EA.PDF"
-    },
-    {
       "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "date": "2026-12-10",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF"
+      "pdf_link": null
     },
     {
       "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
       "date": "2026-12-10",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF"
+      "pdf_link": null
     },
     {
       "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
       "date": "2026-12-10",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF"
+      "pdf_link": null
     },
     {
       "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
       "date": "2026-12-10",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF"
+      "pdf_link": null
     },
     {
       "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, u",
@@ -84,27 +68,27 @@
     },
     {
       "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
       "date": "2026-12-04",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF"
+      "pdf_link": null
     },
     {
       "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
       "date": "2026-12-04",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF"
+      "pdf_link": null
     },
     {
       "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "link": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "date": "2026-12-04",
       "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF"
+      "pdf_link": null
     },
     {
       "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
@@ -169,6 +153,30 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
+    },
+    {
+      "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+      "date": "2026-11-23",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1550828E203BA4C74AA7AF85F02B5E9E8618.PDF"
+    },
+    {
+      "title": "RBI issues Draft Amendment Directions for ‘Preventive Safeguards for Electronic Banking Transactions (EBTs)’",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+      "date": "2026-11-23",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR15481A16A331A8154221B1B3889AD4D0008D.PDF"
+    },
+    {
+      "title": "RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+      "date": "2026-11-23",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR154776E60D974F0545EA975A0B550C301D87.PDF"
     },
     {
       "title": "Advisory: Introduction of Metro Rail as an Additional Mode of Transport in the E-Way Bill System",
@@ -237,14 +245,6 @@
     {
       "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
       "link": "https://www.gst.gov.in/newsandupdates/read/683",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
-      "link": "https://www.gst.gov.in/newsandupdates/read/682",
       "date": "2026-11-01",
       "source": "GST Portal (Official)",
       "category": "gst",
