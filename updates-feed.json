@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:36:16+00:00",
+  "generated_at": "2026-12-16T01:56:12+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,20 +11,92 @@
   ],
   "items": [
     {
-      "title": "RBI cancels Certificate of Registration of 36 NBFCs",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
-      "date": "2026-12-11",
+      "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
+      "date": "2026-12-15",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1707E2977D3E6FF045E8B2B70E681F9A9B22.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR171814C9FB8F367848CBA959CC3D9D1D65EA.PDF"
     },
     {
-      "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
-      "date": "2026-12-11",
-      "source": "RBI Press Release",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17086591211D58A141D5B44ED7C0D21CD30A.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT337CB3F91778C024521A132CBED8E7A321D.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT336CAB98C5273A24B73B4F00F006B48D178.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT335792B32A0EABB44EEB2586D3A84F1C3D2.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT334F9D3BC511F3240C0B71D0F6414487C88.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT333C34BBF359D6D48B1B01A0522F67109A2.PDF"
+    },
+    {
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT332F003D4B21F114CF0BC27BB7662F7B173.PDF"
+    },
+    {
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "date": "2026-12-15",
+      "source": "RBI Notification",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3313723A4DBBEFB4284991E7973FA57269F.PDF"
+    },
+    {
+      "title": "CBDT has rescinded Notification No. S.O. 96(E) dated 7 January 2009, vide Notification No. 165/2026 dated December 2026, while preserving actions taken or omitted before such rescission, with effect from the date of publication in the Official Gazette.",
+      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf##",
+      "pdf_link": null,
+      "date": "2026-12-15",
+      "source": "Income Tax Dept - News & e-Campaigns",
+      "category": "income-tax"
+    },
+    {
+      "title": "CBDT has issued a corrigendum to Notification No. 161/2026, dated 27th November, 2026, substituting Sl. No. 9 in Part B of Form No. 180A with “Total interest paid/credited during the year in India:”, vide Notification No. 166/2026 dated 9th December, 2026.",
+      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf##",
+      "pdf_link": null,
+      "date": "2026-12-15",
+      "source": "Income Tax Dept - News & e-Campaigns",
+      "category": "income-tax"
     },
     {
       "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
@@ -41,22 +113,6 @@
       "source": "RBI Notification",
       "category": "banking",
       "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
-      "date": "2026-12-10",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF"
-    },
-    {
-      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
-      "date": "2026-12-10",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF"
     },
     {
       "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, u",
@@ -81,30 +137,6 @@
       "date": "2026-12-07",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
-    },
-    {
-      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-      "date": "2026-12-04",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
-      "date": "2026-12-04",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF"
-    },
-    {
-      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-      "date": "2026-12-04",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF"
     },
     {
       "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
@@ -203,7 +235,7 @@
       "pdf_link": null
     },
     {
-      "title": "CBDT has notified the Income-tax (Eighth Amendment) Rules, 2026, vide Notification No. 139/2026 dated 30 October 2026, introducing Rule 189A and new Form 112A for intimating the merger of registered non-profit organisations having the same or similar objects under the Income-tax Act, 2025.",
+      "title": "CBDT has notified the Income-tax (Eighth Amendment) Rules, 2026, vide Notification No. 139/2026 dated 30 October 2026, introducing Rule 189A and new Form 112A for intimating the merger of registered non-profit organisations having the same or similar objects under the Income-tax Act, 2025. Click her",
       "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf",
       "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf",
       "date": "2026-11-03",
@@ -213,38 +245,6 @@
     {
       "title": "Advisory on Key Changes in the GST Registration Amendment Process",
       "link": "https://www.gst.gov.in/newsandupdates/read/686",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on Enhancements Related to Composition Levy Functionality under GST",
-      "link": "https://www.gst.gov.in/newsandupdates/read/685",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "TDS Registration Advisory for Dealers in Scrap and Other Notified Goods",
-      "link": "https://www.gst.gov.in/newsandupdates/read/684",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
-      "link": "https://www.gst.gov.in/newsandupdates/read/683",
-      "date": "2026-11-01",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
-      "link": "https://www.gst.gov.in/newsandupdates/read/682",
       "date": "2026-11-01",
       "source": "GST Portal (Official)",
       "category": "gst",
