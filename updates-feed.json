@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:32:30+00:00",
+  "generated_at": "2026-12-23T07:33:45+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -89,14 +89,6 @@
       "source": "RBI Notification",
       "category": "banking",
       "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3400DB2F9CD822547869102BA4BA06A2326.PDF"
-    },
-    {
-      "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230",
-      "date": "2026-12-21",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17520C47576415F947DC9705EEB68CEC5271.PDF"
     },
     {
       "title": "CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and Forms 173C and 173D for annual reporting by foreign companies claiming tax exemption and specified data centres, vide Notification No. 167/2026 dated 14th December 2026, effective from the date of p",
@@ -249,6 +241,14 @@
       "date": "2026-11-03",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
+    },
+    {
+      "title": "Advisory on Key Changes in the GST Registration Amendment Process",
+      "link": "https://www.gst.gov.in/newsandupdates/read/686",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
     }
   ]
 }
