@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:18:00+00:00",
+  "generated_at": "2026-12-25T13:05:58+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -10,6 +10,14 @@
     "mca.gov.in: scraper ran but found 0 items -- see mca_debug.html artifact"
   ],
   "items": [
+    {
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "date": "2026-12-25",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1778WSS68A708233A454F9391729E02A8919E55.PDF"
+    },
     {
       "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
@@ -241,14 +249,6 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
-    },
-    {
-      "title": "CBDT has notified the Income-tax (Eighth Amendment) Rules, 2026, vide Notification No. 139/2026 dated 30 October 2026, introducing Rule 189A and new Form 112A for intimating the merger of registered non-profit organisations having the same or similar objects under the Income-tax Act, 2025.",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-10/Notification-No-139-2026.pdf",
-      "date": "2026-11-03",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
     }
   ]
 }
