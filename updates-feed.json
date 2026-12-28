@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:42:22+00:00",
+  "generated_at": "2026-12-28T15:38:52+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,20 +11,68 @@
   ],
   "items": [
     {
-      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "date": "2026-12-25",
+      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64269",
+      "date": "2026-12-28",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1778WSS68A708233A454F9391729E02A8919E55.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17873334D62086DF480499F0A3AFD896407D.PDF"
     },
     {
-      "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "date": "2026-12-24",
+      "title": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+      "date": "2026-12-28",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1773AAE91FDCE81649EE8DBA944C9D7D899D.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1788E824F4CAF1DD4696B10135BA33087C69.PDF"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1789F51EF4508DE64F07AF03B7B396B83355.PDF"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on UP Money Limited",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64266",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17902B938594C5BD4773854D7DDE5F013132.PDF"
+    },
+    {
+      "title": "RBI imposes monetary penalty on Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64265",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1791E77306BDB84E4D0CB50C15ED3950BD98.PDF"
+    },
+    {
+      "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1786E79A3447F16B4D74827F38D51BFD82A9.PDF"
+    },
+    {
+      "title": "Report on Trend and Progress of Banking in India 2025-26",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR178500DF64819DB44327B3DC62FA802A0722.PDF"
+    },
+    {
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+      "date": "2026-12-28",
+      "source": "RBI Press Release",
+      "category": "banking",
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17848FE21D5F6A7E4928AA44D9CE14E448AC.PDF"
     },
     {
       "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
@@ -201,54 +249,6 @@
       "date": "2026-11-27",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
-    },
-    {
-      "title": "Enhancements in Refund Application (FORM GST RFD-01)",
-      "link": "https://www.gst.gov.in/newsandupdates/read/691",
-      "date": "2026-11-26",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory – Scheduled Maintenance of e-Invoice Services.",
-      "link": "https://www.gst.gov.in/newsandupdates/read/690",
-      "date": "2026-11-26",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Advisory: Introduction of Metro Rail as an Additional Mode of Transport in the E-Way Bill System",
-      "link": "https://www.gst.gov.in/newsandupdates/read/689",
-      "date": "2026-11-20",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "Subject: Advisory on Implementation of e-Invoicing for RCM Domestic Supplies (RCMDOM) and Import of Services (RCMIMP) with effect from 1st January 2027",
-      "link": "https://www.gst.gov.in/newsandupdates/read/688",
-      "date": "2026-11-17",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
-    },
-    {
-      "title": "CBDT has notified that no tax shall be deducted on dividend income paid by an International Financial Services Centre (IFSC) unit engaged in aircraft leasing to another IFSC unit engaged in aircraft leasing, subject to furnishing the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 N",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
-      "date": "2026-11-06",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "Revision in E-Way Bill and Consolidated E-Way Bill Numbering Formats w.e.f. 1 January 2027",
-      "link": "https://www.gst.gov.in/newsandupdates/read/687",
-      "date": "2026-11-04",
-      "source": "GST Portal (Official)",
-      "category": "gst",
-      "pdf_link": null
     }
   ]
 }
