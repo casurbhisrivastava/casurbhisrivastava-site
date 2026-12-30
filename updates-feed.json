@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:35:34+00:00",
+  "generated_at": "2026-12-30T13:42:29+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -41,30 +41,6 @@
       "source": "RBI Press Release",
       "category": "banking",
       "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1801BC57DC29E6824C618A8C5ED772814DB4.PDF"
-    },
-    {
-      "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-      "date": "2026-12-29",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1800C220D2E9A87247929A4B4C7C91FD362D.PDF"
-    },
-    {
-      "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
-      "date": "2026-12-29",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1798C662440DB73C4C799951D6D0058C6B40.PDF"
-    },
-    {
-      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
-      "date": "2026-12-29",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1796E9C1F4069B394BAB9A1E9108B9B79D99.PDF"
     },
     {
       "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
@@ -249,6 +225,30 @@
       "date": "2026-11-27",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
+    },
+    {
+      "title": "Enhancements in Refund Application (FORM GST RFD-01)",
+      "link": "https://www.gst.gov.in/newsandupdates/read/691",
+      "date": "2026-11-26",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory – Scheduled Maintenance of e-Invoice Services.",
+      "link": "https://www.gst.gov.in/newsandupdates/read/690",
+      "date": "2026-11-26",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory: Introduction of Metro Rail as an Additional Mode of Transport in the E-Way Bill System",
+      "link": "https://www.gst.gov.in/newsandupdates/read/689",
+      "date": "2026-11-20",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
     }
   ]
 }
