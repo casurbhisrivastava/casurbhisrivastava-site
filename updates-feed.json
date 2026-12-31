@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:42:29+00:00",
+  "generated_at": "2026-12-31T13:56:06+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
@@ -11,36 +11,28 @@
   ],
   "items": [
     {
-      "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-      "date": "2026-12-29",
+      "title": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304",
+      "date": "2026-12-31",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1804C733C0FE805640A8B675DA1936087D99.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR182639AA3DC1FFE84AF4BEE000315DFD0D35.PDF"
     },
     {
-      "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
-      "date": "2026-12-29",
+      "title": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301",
+      "date": "2026-12-31",
       "source": "RBI Press Release",
       "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/180292E04516416545C0A374D8555C3B6D16.PDF"
+      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR18238C27B564088B4001915DBDB752369097.PDF"
     },
     {
-      "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-      "date": "2026-12-29",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1802A7811B8BE7C547ABB2180303326EB761.PDF"
-    },
-    {
-      "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
-      "date": "2026-12-29",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1801BC57DC29E6824C618A8C5ED772814DB4.PDF"
+      "title": "CBDT has extended the deadline under the Foreign Assets of Small Taxpayers–Disclosure Scheme, 2026, from 31 December 2026 to 31 January 2027, vide Notification No. 169/2026 dated 30 December 2026, by amending Rule 2(4) of the Foreign Assets of Small Taxpayers–Disclosure Scheme Rules, 2026, with effe",
+      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf#####",
+      "pdf_link": null,
+      "date": "2026-12-31",
+      "source": "Income Tax Dept - News & e-Campaigns",
+      "category": "income-tax"
     },
     {
       "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
@@ -105,14 +97,6 @@
       "source": "RBI Notification",
       "category": "banking",
       "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT351516C9A01E5DC4702AD0273AFDD216C85.PDF"
-    },
-    {
-      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3503EA23F08B6BC429FB31034542EBB00FB.PDF"
     },
     {
       "title": "CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission of statements reporting crypto-asset transactions in Form No. 167, under Section 509 of the Income-tax Act, 2025, read with Rule 243 of the Income-tax Rules, 2026, vide Notification No. ",
@@ -181,7 +165,7 @@
     {
       "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
       "link": "https://www.incometax.gov.in/iec/foportal/latest-news",
-      "pdf_link": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-155-2026.pdf",
+      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2020-02/vision-mission-values-2020-07012011.pdf",
       "date": "2026-12-04",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
@@ -249,6 +233,22 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
+    },
+    {
+      "title": "Subject: Advisory on Implementation of e-Invoicing for RCM Domestic Supplies (RCMDOM) and Import of Services (RCMIMP) with effect from 1st January 2027",
+      "link": "https://www.gst.gov.in/newsandupdates/read/688",
+      "date": "2026-11-17",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "CBDT has notified that no tax shall be deducted on dividend income paid by an International Financial Services Centre (IFSC) unit engaged in aircraft leasing to another IFSC unit engaged in aircraft leasing, subject to furnishing the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 N",
+      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
+      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
+      "date": "2026-11-06",
+      "source": "Income Tax Dept - News & e-Campaigns",
+      "category": "income-tax"
     }
   ]
 }
