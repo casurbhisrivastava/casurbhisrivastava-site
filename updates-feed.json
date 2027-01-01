@@ -1,172 +1,30 @@
 {
-  "generated_at": "2026-12-31T13:56:06+00:00",
+  "generated_at": "2027-01-01T14:31:55+00:00",
   "sources": [
     "https://www.rbi.org.in/pressreleases_rss.xml",
     "https://www.rbi.org.in/notifications_rss.xml",
     "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1"
   ],
   "errors": [
+    "https://www.rbi.org.in/pressreleases_rss.xml: malformed XML/RSS response (not well-formed (invalid token): line 1, column 54)",
+    "https://www.rbi.org.in/notifications_rss.xml: malformed XML/RSS response (not well-formed (invalid token): line 1, column 54)",
     "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1: malformed XML/RSS response (not well-formed (invalid token): line 15, column 70)",
     "mca.gov.in: scraper ran but found 0 items -- see mca_debug.html artifact"
   ],
   "items": [
     {
-      "title": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304",
-      "date": "2026-12-31",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR182639AA3DC1FFE84AF4BEE000315DFD0D35.PDF"
+      "title": "Gross and Net GST revenue collections for the month of December, 2026",
+      "link": "https://www.gst.gov.in/newsandupdates/read/695",
+      "date": "2027-01-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
     },
     {
-      "title": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301",
-      "date": "2026-12-31",
-      "source": "RBI Press Release",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR18238C27B564088B4001915DBDB752369097.PDF"
-    },
-    {
-      "title": "CBDT has extended the deadline under the Foreign Assets of Small Taxpayers–Disclosure Scheme, 2026, from 31 December 2026 to 31 January 2027, vide Notification No. 169/2026 dated 30 December 2026, by amending Rule 2(4) of the Foreign Assets of Small Taxpayers–Disclosure Scheme Rules, 2026, with effe",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf#####",
-      "pdf_link": null,
-      "date": "2026-12-31",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3592509EE8104A64D308617BF1B078CED0A.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT358AE51141256F74EB2A65525FA8F064F94.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT357330D76FF5A3045DFBEF73E9265A7CF34.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT356BFA829FCD20D43078A65061D245225F9.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT355A658A44F6A414A51BC618A0AFADBFBED.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3544F92577ADE02478CBDEBB56519D978B0.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3532E92186C024A4C988934D07041D07B78.PDF"
-    },
-    {
-      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-      "date": "2026-12-29",
-      "source": "RBI Notification",
-      "category": "banking",
-      "pdf_link": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT351516C9A01E5DC4702AD0273AFDD216C85.PDF"
-    },
-    {
-      "title": "CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission of statements reporting crypto-asset transactions in Form No. 167, under Section 509 of the Income-tax Act, 2025, read with Rule 243 of the Income-tax Rules, 2026, vide Notification No. ",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-5-of-2026-Procedure-for-registration.pdf####",
-      "pdf_link": null,
-      "date": "2026-12-29",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT, through the Directorate of Income Tax (Systems), has notified the procedure for registration and submission of the Statement of Reportable Account in Form No. 166, under Section 508 of the Income-tax Act, 2025, read with Rule 239 of the Income-tax Rules, 2026. The notification prescribes regis",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-4-of-2026-Procedure-for-registration.pdf#####",
-      "pdf_link": null,
-      "date": "2026-12-29",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified the Income-tax (Twelfth Amendment) Rules, 2026, introducing Rules 281C and 281D and Forms 173C and 173D for annual reporting by foreign companies claiming tax exemption and specified data centres, vide Notification No. 167/2026 dated 14th December 2026, effective from the date of p",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-167-2026.pdf###",
-      "pdf_link": null,
-      "date": "2026-12-16",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has rescinded Notification No. S.O. 96(E) dated 7 January 2009, vide Notification No. 165/2026 dated December 2026, while preserving actions taken or omitted before such rescission, with effect from the date of publication in the Official Gazette.",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-165-2026.pdf##",
-      "pdf_link": null,
-      "date": "2026-12-15",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has issued a corrigendum to Notification No. 161/2026, dated 27th November, 2026, substituting Sl. No. 9 in Part B of Form No. 180A with “Total interest paid/credited during the year in India:”, vide Notification No. 166/2026 dated 9th December, 2026.",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf##",
-      "pdf_link": null,
-      "date": "2026-12-15",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified the Joint Secretary (Budget), Department of Economic Affairs, Ministry of Finance, as the designated authority for sharing information regarding the review of National Small Savings Fund (NSSF) account holders, including Public Provident Fund (PPF) and Sukanya Samriddhi Accounts, u",
-      "link": "http://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-163-2026.pdf#",
-      "pdf_link": null,
-      "date": "2026-12-07",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified the Income-tax (Removal of Difficulties) Second Order, 2026, extending the applicability of Rule 75 of the Income-tax Rules, 2026, for verification of non-resident status while claiming double taxation relief under section 90 of the Income-tax Act, 1961, for A.Y. 2026-27 and earlie",
-      "link": "http://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-162-2026.pdf#",
-      "pdf_link": null,
-      "date": "2026-12-07",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified revised Rule 75 and Forms No. 41 and 41A for non-residents to furnish documents and information for claiming double taxation relief under section 159(1) and (2) of the Income-tax Act, 2025, including verification of residential status and investment-related disclosures, vide Notifi",
-      "link": "http://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-161-2026.pdf#",
-      "pdf_link": null,
-      "date": "2026-12-07",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified Form No. 173B for non-residents to furnish annual information for claiming exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025, vide Notification No. 156/2026 dated 30 November 2026, by inserting Rule 281B in the Income-tax Rules, 2026, with effect from the",
-      "link": "https://www.incometax.gov.in/iec/foportal/latest-news",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2020-02/vision-mission-values-2020-07012011.pdf",
-      "date": "2026-12-04",
+      "title": "Online, Offline and Excel utilities for filing Updated Return in ITR-1 to 7 for AY 2026-27 are available now. Click here Follow us on <a class=\"social_icon\" href=\"https://www.instagram.com/incometaxindia.official?igshid=1npzoca4rcy57\" target=\"_blank\" rel=\"noref",
+      "link": "https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns",
+      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2027-01/ITR%201_Schema%20change%20document_AY2026-27_V1.2.pdf",
+      "date": "2027-01-01",
       "source": "Income Tax Dept - News & e-Campaigns",
       "category": "income-tax"
     },
@@ -193,22 +51,6 @@
       "source": "GST Portal (Official)",
       "category": "gst",
       "pdf_link": null
-    },
-    {
-      "title": "CBDT has notified Form No. 180A for the New Development Bank (NDB) to furnish annual information for claiming exemption under Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025, vide Notification No. 155/2026 dated 27 November 2026, by inserting Rule 288A in the Income-tax Rules, 2026, wit",
-      "link": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-155-2026.pdf",
-      "pdf_link": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-No-155-2026.pdf",
-      "date": "2026-11-30",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
-    },
-    {
-      "title": "CBDT has notified a transfer pricing tolerance range of 1% for wholesale trading and 3% for all other cases for Assessment Year 2026-27, vide Notification No. 153/2026 dated 25 November 2026, under the Income-tax (Removal of Difficulties) Order, 2026, with retrospective applicability to the tax year",
-      "link": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-153-2026.pdf",
-      "pdf_link": "https://wwwnew.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-153-2026.pdf",
-      "date": "2026-11-27",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
     },
     {
       "title": "Enhancements in Refund Application (FORM GST RFD-01)",
@@ -243,12 +85,100 @@
       "pdf_link": null
     },
     {
-      "title": "CBDT has notified that no tax shall be deducted on dividend income paid by an International Financial Services Centre (IFSC) unit engaged in aircraft leasing to another IFSC unit engaged in aircraft leasing, subject to furnishing the prescribed Form No. 1(N), vide Notification No. 141/2026 dated 4 N",
-      "link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
-      "pdf_link": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-11/Notification-No-141-2026.pdf",
-      "date": "2026-11-06",
-      "source": "Income Tax Dept - News & e-Campaigns",
-      "category": "income-tax"
+      "title": "Revision in E-Way Bill and Consolidated E-Way Bill Numbering Formats w.e.f. 1 January 2027",
+      "link": "https://www.gst.gov.in/newsandupdates/read/687",
+      "date": "2026-11-04",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Key Changes in the GST Registration Amendment Process",
+      "link": "https://www.gst.gov.in/newsandupdates/read/686",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Enhancements Related to Composition Levy Functionality under GST",
+      "link": "https://www.gst.gov.in/newsandupdates/read/685",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "TDS Registration Advisory for Dealers in Scrap and Other Notified Goods",
+      "link": "https://www.gst.gov.in/newsandupdates/read/684",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on the Revised Process for Approval of Registration Cancellation application under Form GST REG-16",
+      "link": "https://www.gst.gov.in/newsandupdates/read/683",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Simplified Registration Scheme under Rule 14B of the CGST Rules, 2017",
+      "link": "https://www.gst.gov.in/newsandupdates/read/682",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Advisory on Important Changes in FORM GST REG-01 for GST Registration",
+      "link": "https://www.gst.gov.in/newsandupdates/read/681",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Gross and Net GST revenue collections for the month of October, 2026",
+      "link": "https://www.gst.gov.in/newsandupdates/read/680",
+      "date": "2026-11-01",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Introduction of e-Invoicing Facility for Recipient Generated Self Invoices under Reverse Charge Mechanism for Domestic Supplies from Unregistered Persons (RCMDOM) and Import of Services (RCMIMP)",
+      "link": "https://www.gst.gov.in/newsandupdates/read/678",
+      "date": "2026-10-16",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Annual Returns in the form of GSTR-9/9C for FY 2025-26",
+      "link": "https://www.gst.gov.in/newsandupdates/read/677",
+      "date": "2026-10-13",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "FAQs in relation to recommendations of the 57th GST Council Meeting",
+      "link": "https://www.gst.gov.in/newsandupdates/read/676",
+      "date": "2026-10-13",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
+    },
+    {
+      "title": "Recommendations of the 57th GST Council Meeting – Key Reforms",
+      "link": "https://www.gst.gov.in/newsandupdates/read/675",
+      "date": "2026-10-09",
+      "source": "GST Portal (Official)",
+      "category": "gst",
+      "pdf_link": null
     }
   ]
 }
